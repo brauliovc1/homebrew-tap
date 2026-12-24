@@ -1,6 +1,6 @@
 cask "bonsai" do
-  version "0.1.5"
-  sha256 "437dd749610da75e7564dcc9330ad9e7f58e64961a1b27e1596d9611addc4978"
+  version "0.1.6"
+  sha256 "ab769022a379652044691e7e6d6a2206e1d28f66ee73982a4257b6e2a3413e69"
 
   url "https://github.com/brauliovc1/bonsai/releases/download/v#{version}/Bonsai-#{version}.dmg"
   name "Bonsai"
